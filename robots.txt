@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://my-brandd.vercel.app/sitemap.xml
